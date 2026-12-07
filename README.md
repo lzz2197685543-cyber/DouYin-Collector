@@ -50,7 +50,8 @@ pip install -r requirements.txt
 python -m playwright install chromium
 ```
 
-首次运行前确认 **Node.js 可用**（仅诊断模块需要）：`node -v`。
+签名器需要 **Node.js**（便携版已内置 `node.exe`，源码运行请先装 Node）：`node -v`。
+`utils/bdms/` 里的签名件和 `node_modules/xmlhttprequest` 已随仓库带，不用额外 `npm install`。
 
 ---
 
