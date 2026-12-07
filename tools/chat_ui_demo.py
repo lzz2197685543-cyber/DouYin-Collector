@@ -138,9 +138,15 @@ def main() -> int:
     def shoot(path: Path) -> None:
         from PIL import ImageGrab
 
+        # 截图前把窗口提到最前，避免微信/钉钉悬浮窗、输入法候选框盖在界面上。
+        app.lift()
+        app.attributes("-topmost", True)
         app.update_idletasks()
+        app.update()
+        time.sleep(0.35)
         x, y = app.winfo_rootx(), app.winfo_rooty()
         ImageGrab.grab(bbox=(x, y, x + app.winfo_width(), y + app.winfo_height())).save(path)
+        app.attributes("-topmost", False)
         print("截图：", path)
 
     shoot(ROOT / "docs" / "shot_chat_answer.png")
