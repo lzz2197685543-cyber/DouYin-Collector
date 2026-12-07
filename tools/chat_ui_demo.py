@@ -176,7 +176,7 @@ def main() -> int:
     assert copied == chat._last_markdown and "## " in copied, "复制内容不是 Markdown 原文"
     print(f"复制 Markdown 校验通过（{len(copied)} 字）")
 
-    shoot(ROOT / "docs" / "shot_chat_free_light.png")
+    shoot(ROOT / "docs" / "shot_chat_free_light_clean.png")
 
     if not keep:
         for conversation in chat.service.store.list_conversations():
