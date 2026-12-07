@@ -22,8 +22,9 @@
 
 ## 0. 直接使用（Windows 便携版）
 
-不想装 Python 的话，下载 `DouYinCollector-win64.zip` 解压到**有写权限**的目录
-（不要放 `C:\Program Files`），双击 `DouYinCollector.exe` 即可。
+不想装 Python 的话，直接下载
+**[DouYinCollector-win64.zip](https://github.com/lzz2197685543-cyber/DouYin-Collector/releases/latest/download/DouYinCollector-win64.zip)**
+解压到**有写权限**的目录（不要放 `C:\Program Files`），双击 `DouYinCollector.exe` 即可。
 
 - 已内置 Chromium 和 faster-whisper `small` 模型，**首次转写不需要联网下载模型**；
 - 登录态、导出、转写缓存都在同目录 `data\` 下，整个文件夹可以拷走；
