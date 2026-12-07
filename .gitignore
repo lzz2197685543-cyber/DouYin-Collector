@@ -29,3 +29,6 @@ __pycache__/
 
 # Node 依赖（utils/bdms 里用 npm 装）
 node_modules/
+
+tools/gh/
+tools/gh.zip

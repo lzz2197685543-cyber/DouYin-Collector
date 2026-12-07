@@ -26,6 +26,11 @@ if str(ROOT) not in sys.path:
 if getattr(sys, "frozen", False):
     package_root = Path(sys.executable).resolve().parent
     os.environ.setdefault("PLAYWRIGHT_BROWSERS_PATH", str(package_root / "browsers"))
+    # 签名器需要 node；把 Playwright 自带的 node.exe 放进 PATH，
+    # 用户机器上没装 Node.js 也能抓作品/评论。
+    node_dir = package_root / "_internal" / "playwright" / "driver"
+    if (node_dir / "node.exe").exists():
+        os.environ["PATH"] = str(node_dir) + os.pathsep + os.environ.get("PATH", "")
     local_temp = package_root / "data" / "tmp"
     try:
         local_temp.mkdir(parents=True, exist_ok=True)

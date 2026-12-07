@@ -43,6 +43,10 @@ for package in PACKAGES:
     binaries += pkg_binaries
     hiddenimports += pkg_hidden
 
+# 签名器：bdms.js + sign_server.js + node_modules 必须跟着走，
+# 否则打包版能扫码登录，但抓作品/评论时会报“签名件不存在”。
+datas.append((os.path.join(ROOT, "utils", "bdms"), os.path.join("utils", "bdms")))
+
 hiddenimports += [
     "playwright._impl._driver",
     "playwright.sync_api",
