@@ -1,0 +1,11 @@
+{
+  "built_at": "2026-12-01T18:07:59+08:00",
+  "source_js": "D:\\sd14\\DouYin_Video\\js_reverse_cache\\source\\bdms_1.0.1.19.js",
+  "source_sha256": "be78dac86ecd19ec239f6d7f6fa2a3a07b933a494b4e60b85b770a45286f7b73",
+  "output_sha256": "8f3ed7c0c4a44db22ffe07ea13b35d67131ffed9a0d8c9049d801f94eeafb4d9",
+  "source_ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36",
+  "build_ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+  "ua_replacements": 1,
+  "bdms_release": "b-1.0.1.19-fix.01",
+  "bdms_sdk_version": "1.6.1"
+}

@@ -1,0 +1,31 @@
+# 运行期数据：数据库、登录态、导出、转写缓存、模型，都不进仓库
+data/
+logs/
+
+# 逆向证据体积大且常变，按项目约定留在本地
+js_reverse_cache/
+
+# 打包产物
+dist/
+build/
+*.zip
+SHA256.txt
+
+# 密钥/环境文件
+.env
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+
+# 编辑器
+.vscode/
+.idea/
+.pytest_cache/
+
+# Node 依赖（utils/bdms 里用 npm 装）
+node_modules/
